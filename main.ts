@@ -1,6 +1,6 @@
 // Self-Incriminating Bug Lines
-// One bug-report subject line, at most 200 characters,
-// written to /output/entry.txt.
+// One bug-report subject line (80 characters, limit 200),
+// written to /output/entry.txt for the pairwise judge.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
